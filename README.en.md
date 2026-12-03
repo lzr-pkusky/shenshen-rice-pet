@@ -80,7 +80,6 @@ The regression tests use synthetic sessions. The WebKit launch check requires a 
 
 ## Credits and references
 
-- **上善无形** created the original whale-girl design. [Original artist’s post](https://www.bilibili.com/opus/1231977657712771073)
 - **Shenshen Pet contributors** made the original Shenshen sprite pack under CC BY-NC-SA 4.0. This edition builds on its character, costume and animation frames, with rice-eating poses, alerts, directional gaze and interactions. [Upstream asset license](THIRD_PARTY_NOTICES/Shenshen-ASSET_LICENSE.md)
 - **YunYueSama** provided a reference for movement and presentation through the DeepSeek pet project. Its attribution license and asset notice accompany both downloads. [YunYueSama/codex-deepseek-pet](https://github.com/YunYueSama/codex-deepseek-pet)
 - A supplied pose reference guided the bowl grip, chopsticks and puffed-cheek chewing. The release distributes the adapted animation. The original reference image remains with its provider.
