@@ -82,7 +82,6 @@ python3 scripts/tests/app_logs.py "build/unpacked/深深.app"
 
 ## 原作者与参考来源 · Credits and references
 
-- 原始鲸鱼娘形象由**上善无形**创作。[原作者发布页](https://www.bilibili.com/opus/1231977657712771073)
 - 原版深深精灵来自 **Shenshen Pet contributors**，按 CC BY-NC-SA 4.0 分享。项目沿用锁定立绘、服装与动作素材，新增或改编了干饭、提醒、视线与互动。[上游素材许可](THIRD_PARTY_NOTICES/Shenshen-ASSET_LICENSE.md)
 - 作者：**YunYueSama**。本项目参考其大肥鱼项目的动作与表现形式，保留原作者要求的署名及完整许可。[YunYueSama/codex-deepseek-pet](https://github.com/YunYueSama/codex-deepseek-pet)
 
