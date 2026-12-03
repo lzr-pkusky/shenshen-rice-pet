@@ -1,0 +1,61 @@
+{
+  "ok": true,
+  "atlas": "codex-pet/spritesheet.webp",
+  "encoded_bytes": 2348340,
+  "sha256": "98a9db8a6b1a65116b1abfa2ee136118d914626c165ab1f055fe8377ab716c82",
+  "jump": {
+    "idle_baseline": 201,
+    "jump_baselines": [
+      202,
+      199,
+      192,
+      199,
+      201
+    ],
+    "airborne_lift_pixels": 10,
+    "landing_delta_pixels": 0
+  },
+  "look_registration": {
+    "neutral_center_x": 96.0,
+    "look_centers_x": [
+      96.0,
+      96.0,
+      96.0,
+      96.0,
+      96.0,
+      96.0,
+      96.0,
+      96.0,
+      96.0,
+      96.0,
+      96.0,
+      96.0,
+      96.0,
+      96.0,
+      96.0,
+      96.0
+    ],
+    "look_widths": [
+      142,
+      142,
+      142,
+      142,
+      142,
+      142,
+      142,
+      142,
+      142,
+      142,
+      142,
+      142,
+      142,
+      142,
+      142,
+      142
+    ],
+    "maximum_center_drift_pixels": 0.0,
+    "maximum_width_ratio": 1.0
+  },
+  "errors": [],
+  "warnings": []
+}

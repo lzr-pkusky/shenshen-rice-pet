@@ -1,0 +1,13 @@
+<header><div class="brand"><i>鲸</i><span>深深的饭桌</span></div><div class="topright"><span id="connection">本地验收</span><button id="float" hidden>回到桌面</button></div></header>
+<main><section class="scene"><div class="headline"><p>DEEPSEEK 酱</p><h1>干饭吧，深深。</h1></div><div class="stage"><div class="actor-anchor"><span class="orbit" aria-hidden="true"></span><button id="pet" aria-label="喂深深一口白饭" title="单击喂饭，右键或空格摸摸"><canvas width="192" height="208"></canvas></button></div></div><div class="status"><div><span class="dot"></span><strong id="state">空手待机</strong><p id="caption"></p></div><span id="affinity">好感 0</span></div></section>
+<aside id="miniCard" hidden><button id="miniOpen"></button><small id="miniStats"></small><small id="miniFeedback" role="status"></small><div id="miniActions"><button id="miniDismiss" hidden>收起提醒</button><button id="miniResume" hidden>复制命令</button><button id="miniFolder" hidden>打开项目目录</button></div></aside><section class="controls"><section id="sessions" hidden><h2>Codex 会话</h2><div id="queue"></div></section><h2>和深深互动</h2><div class="row feedrow"><button data-event="feed" class="primary">喂一口白饭</button><button data-event="pet">摸摸</button><button data-event="cancel">回到待机</button></div>
+<div class="sectionhead"><h2>Codex 状态</h2><span>手动演示</span></div><div class="buttons" id="events"></div>
+<div class="sectionhead"><h2>动作图鉴</h2><span id="clipcount"></span></div><div id="catalog"></div><div class="row" id="scrub" hidden><button id="prev" aria-label="上一帧">上一帧</button><button id="pause">暂停</button><button id="next" aria-label="下一帧">下一帧</button><span id="counter"></span></div>
+<div class="sectionhead"><h2>连续演示</h2></div><button id="tour">播放验收流程</button><p id="note" aria-live="polite">点深深喂饭。每完成一口好感 +1，每 5 点收碗后空手欢呼。</p>
+<details class="flow"><summary>查看状态机</summary><dl>
+<dt>空手待机</dt><dd>单击接碗 → 吃完好感 +1 → 收碗。好感每满 5 点收碗后再空手欢呼。</dd>
+<dt>任务开始</dt><dd>抬眼思考 → 收到生成或用量事件时端碗 → 循环扒饭。工作中喂一口或摸摸，回应后回到当前任务动作。</dd>
+<dt>工具执行</dt><dd>读取文件或查看差异时看屏幕点头打勾；持碗时停筷核对清单。写入或执行命令时，空手工作，持碗等候。收到继续事件后恢复工作。</dd>
+<dt>等待或报错</dt><dd>空手和持碗各有提醒动作。点击会回应你，等待状态保留到用户回复；报错气泡一直保留到恢复；瞬时流错误在生成恢复后解除。</dd>
+<dt>拖拽与收尾</dt><dd>按住拎起 → 松手屈膝 → 回到当前状态。任务结束时放下碗；新会话从自己的状态开始。</dd>
+</dl></details></section></main><footer><span>深深 · 干饭版 1.6</span><details><summary>素材署名</summary><p>原始形象：上善无形。深深精灵：Shenshen Pet contributors，CC BY-NC-SA 4.0。扩展动作：YunYueSama / codex-deepseek-pet。本次改编新增白饭动作、提醒、状态机与本地联动。</p></details></footer>
